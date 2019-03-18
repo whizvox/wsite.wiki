@@ -4,31 +4,29 @@ This wiki is meant to serve as a guide on how to use Wsite as a server-side oper
 
 **Wsite is still early on in development, so a lot of what's written here is subject to change without warning. Also, because of that, older versions of configuration files and databases are not backwards compatible.**
 
-## For server-side operators
-
+## Server-side operation
 * [Lifecycle](https://github.com/whizvox/wsite/wiki/Lifecycle)
-* Configuration file
-* Database file
-* Assets directory
+* Configuration _(wip)_
+* Database _(wip)_
+* Assets _(wip)_
 
-## For client-side operators
+## Client-side operation
+* Logging in and out _(wip)_
+* Control routes _(wip)_
+* Applying configuration settings _(wip)_
+* Managing assets _(wip)_
+* Managing pages _(wip)_
+* Managing users _(wip)_
+* Managing permissions _(unimplemented)_
 
-* Logging in and out
-* Configuration
-* Managing assets
-* Managing pages
-* Managing other users
+## REST API
+* Parsing JSON results _(wip)_
+* Access tokens _(temporarily)_
+* API permissions _(unimplemented)_
+* Managing assets _(wip)_
+* Managing pages _(wip)_
+* Managing users _(wip)_
+* Managing permissions _(unimplemented)_
+* Applying configuration settings _(wip)_
 
-## For REST API users
-
-* Parsing JSON results
-* Access tokens (temporary)
-* Permissions (not implemented)
-* Managing assets
-* Managing pages
-* Managing users
-* Modifying / applying configuration settings
-
-## For Java API users
-
-* (not implemented...)
+## Java API _(unimplemented)_
