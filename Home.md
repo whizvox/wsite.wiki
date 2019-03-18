@@ -6,7 +6,7 @@ This wiki is meant to serve as a guide on how to use Wsite as a server-side oper
 
 ## For server-side operators
 
-* Lifecycle
+* [Lifecycle](https://github.com/whizvox/wsite/wiki/Lifecycle)
 * Configuration file
 * Database file
 * Assets directory
